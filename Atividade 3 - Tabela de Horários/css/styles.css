@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+header { 
+    flex-shrink: 0;
+}
+
+table {
+    margin: auto;
+    padding: 0;
+    border: solid black 1px;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: center;
+    padding: 10px;
+    border: solid black 1px;
+}
+
+footer {
+    flex-shrink: 0;
+    margin: auto;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+li {
+    list-style: none;
+    margin: 0;
+}
+
+ul {
+    padding: 0;
+    text-align: center;
+}

@@ -1,0 +1,73 @@
+html {
+    height: fit-content;
+    background-image: url(../img/Eu.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+body {
+    height: fit-content;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    backdrop-filter: blur(20px) brightness(60%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+
+}
+
+header {
+    text-align: center;
+    margin: auto;
+    width: 100%;
+    color: rgb(223, 236, 240);
+}
+
+img {
+    width: 40%;
+    border-radius: 20px;
+}
+
+article {
+    border-radius: 20px;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    width: 920px;
+    background: rgba(54, 62, 63, 0.6);
+    color: rgb(223, 236, 240);
+    
+}
+
+div {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 1000px;
+    height: 100%;
+}
+
+.biografia {
+    width: 350px;
+    font-size: 20px;
+    align-self: center;
+    text-align: justify;
+}
+
+a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0px;
+    text-decoration: none;
+    color: rgb(87, 176, 188);
+}
+
+footer {
+    text-align: center;
+    color: rgb(223, 236, 240);
+}
